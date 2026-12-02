@@ -1,0 +1,24 @@
+# Laravel Rust 0.1.4
+
+> Manuale ufficiale e riferimento API di Laravel Rust, fissati al pacchetto `laravel-rust` 0.1.4. In Rust il nome della crate importata è `laravel`.
+
+Leggi `Cargo.toml`, `Cargo.lock` e le feature attive prima di riutilizzare una firma. Identifica moduli, macro e comandi Rust applicabili. Per una richiesta puntuale cerca il simbolo nel catalogo o nella directory `api/`, poi leggi la sezione del manuale che spiega come usarlo. Cita la pagina locale o la fonte versionata in testa al file.
+
+## Percorsi principali
+
+- [Guida di consultazione](GUIDA-LLM.md): flusso di lavoro, aree operative e controlli.
+- [Manuale](manual/INDEX.md): tutte le guide nell’ordine ufficiale.
+- [Riferimento API](api/README.md): indice dei moduli, tipi, tratti, macro e metodi.
+- [Catalogo JSONL](catalog.jsonl): ricerca per pagina o simbolo, con origine versionata.
+- [Provenienza](sources.json): versione, archivio, checksum, profilo Rustdoc e copertura.
+
+## Pagine frequenti
+
+- [Installazione](manual/installation.md): CLI, toolchain e creazione dell’app.
+- [Struttura dell’app](manual/structure.md): convenzioni dei file e punti d’ingresso.
+- [Routing](manual/routing.md): registrazione, binding e URL.
+- [Validazione](manual/validation.md): input tipizzato, regole e autorizzazione.
+- [Modelli](manual/models.md): accesso ai record e aggiornamenti.
+- [Code](manual/queues.md): worker, dispatch, tentativi e transazioni.
+- [Workflow](manual/workflows.md): step duraturi, attese e ripresa.
+- [Testing](manual/testing.md): test applicativi, factory, fake e tempo.

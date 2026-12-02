@@ -1,0 +1,31 @@
+# Three.js r187
+
+> Documentazione ufficiale di Three.js per la release r187 (`three@0.187.0`). Il manuale, l’API e la guida TSL sono disponibili in Markdown per la consultazione locale.
+
+Apri le pagine pertinenti alla domanda. Per codice esistente, leggi la versione in `package.json` e nel lockfile, poi accerta renderer e stile degli import prima di applicare un esempio. Cerca i simboli esatti nella directory `api/`, consulta l’ereditarietà indicata nelle pagine e verifica import, firme, unità e prerequisiti. Cita la pagina locale o il collegamento al commit riportato in testa alla pagina.
+
+## Percorsi principali
+
+- [Guida di consultazione](GUIDA-LLM.md): flusso di lavoro, scelte di implementazione, diagnostica e riferimenti.
+- [Manuale](manual/INDEX.md): tutte le lezioni, nell’ordine ufficiale.
+- [API](api/API-INDEX.md): classi, moduli, nodi, materiali, addon e membri ereditati.
+- [Guida TSL](tsl/INDEX.md): sintassi, nodi, materiali, compute ed esempi.
+- [Riferimento TSL](api/TSL.md): funzioni e costanti della libreria di shader.
+- [Catalogo JSONL](catalog.jsonl): percorso, titolo, sezione, fonte e sintesi quando disponibile.
+
+## Pagine frequenti
+
+- [Installazione](manual/installation.md): npm, import map e addon.
+- [Prima scena](manual/creating-a-scene.md): scena, camera, mesh e ciclo di rendering.
+- [Rendering responsive](manual/responsive.md): dimensioni del canvas e proiezione della camera.
+- [Caricamento glTF](manual/load-gltf.md): asset, illuminazione e inquadratura.
+- [WebGLRenderer](api/WebGLRenderer.md): rendering con WebGL.
+- [WebGPURenderer](manual/webgpurenderer.md): inizializzazione, materiali e pipeline.
+- [Gestione del colore](manual/color-management.md): spazio di lavoro, texture e output.
+- [Dispose](manual/how-to-dispose-of-objects.md): ciclo di vita delle risorse GPU.
+
+## Optional
+
+- [Esempi](examples/INDEX.md): sorgenti del manuale e galleria della release ufficiale.
+- [Provenienza](sources.json): release, commit, conteggi e indici upstream.
+- [Guida alle migrazioni](https://github.com/mrdoob/three.js/wiki/Migration-Guide): modifiche tra release.

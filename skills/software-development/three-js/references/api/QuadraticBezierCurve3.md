@@ -1,0 +1,87 @@
+> Three.js r187 · Core / Extras · [Fonte Markdown](https://github.com/mrdoob/three.js/blob/7e89746a687bb88271253698fa108b1dd59825d0/docs/pages/QuadraticBezierCurve3.html.md) · [API online](https://threejs.org/docs/pages/QuadraticBezierCurve3.html)
+
+*Inheritance: Curve →*
+
+<a id="QuadraticBezierCurve3"></a>
+
+# QuadraticBezierCurve3
+
+A curve representing a 3D Quadratic Bezier curve.
+
+<a id="Constructor"></a>
+
+## Constructor
+
+### new QuadraticBezierCurve3( v0 : Vector3, v1 : Vector3, v2 : Vector3 )
+
+Constructs a new Quadratic Bezier curve.
+
+**v0**
+
+The start point.
+
+**v1**
+
+The control point.
+
+**v2**
+
+The end point.
+
+<a id="Properties"></a>
+
+## Properties
+
+<a id="isQuadraticBezierCurve3"></a>
+
+### .isQuadraticBezierCurve3 : boolean (readonly)
+
+This flag can be used for type testing.
+
+Default is `true`.
+
+<a id="v0"></a>
+
+### .v0 : Vector3
+
+The start point.
+
+<a id="v1"></a>
+
+### .v1 : Vector3
+
+The control point.
+
+<a id="v2"></a>
+
+### .v2 : Vector3
+
+The end point.
+
+<a id="Methods"></a>
+
+## Methods
+
+<a id="getPoint"></a>
+
+### .getPoint( t : number, optionalTarget : Vector3 ) : Vector3
+
+Returns a point on the curve.
+
+**t**
+
+A interpolation factor representing a position on the curve. Must be in the range `[0,1]`.
+
+**optionalTarget**
+
+The optional target vector the result is written to.
+
+**Overrides:** [Curve#getPoint](Curve.md#getPoint)
+
+**Returns:** The position on the curve.
+
+<a id="Source"></a>
+
+## Source
+
+[src/extras/curves/QuadraticBezierCurve3.js](https://github.com/mrdoob/three.js/blob/7e89746a687bb88271253698fa108b1dd59825d0/src/extras/curves/QuadraticBezierCurve3.js)

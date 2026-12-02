@@ -1,0 +1,42 @@
+{
+  "package": "laravel-rust",
+  "version": "0.1.4",
+  "rust_version": "1.99",
+  "website": "https://laravel.com/rust/docs",
+  "website_pages": 67,
+  "repository": "https://github.com/laravel/rust-framework",
+  "license": "MIT",
+  "crate": {
+    "archive": "https://static.crates.io/crates/laravel-rust/laravel-rust-0.1.4.crate",
+    "sha256": "720eb3a3e71c72853c23465cfdd6f479f707efaa06df2cc2b9d43393e6111bca",
+    "git_revision": "1bd3cdf1129c093b0c19042d5a5ebd4f16b4a610",
+    "published_at": "2026-12-01T21:48:09.577850Z"
+  },
+  "rustdoc": {
+    "archive": "https://docs.rs/crate/laravel-rust/0.1.4/download",
+    "root": "https://docs.rs/laravel-rust/0.1.4/laravel/",
+    "feature_profile": "all-features",
+    "generated": 1231,
+    "excluded": {
+      "dependency_reexports": 1258,
+      "redirect_or_no_source": 76
+    },
+    "kind_counts": {
+      "attr": 27,
+      "derive": 17,
+      "index": 82,
+      "struct": 553,
+      "fn": 274,
+      "trait": 159,
+      "type": 6,
+      "enum": 88,
+      "constant": 5,
+      "macro": 20
+    },
+    "validated_source_paths": 1226
+  },
+  "document_counts": {
+    "manual": 68,
+    "api": 1231
+  }
+}
