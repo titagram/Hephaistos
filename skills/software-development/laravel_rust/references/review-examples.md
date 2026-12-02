@@ -1,6 +1,6 @@
-# Rust App — esempi per la review SOLID
+# Laravel Rust — esempi per la review SOLID
 
-Usa questi scenari per scegliere una struttura, non come specifica di funzionalità già presenti nell'app. Per macro, feature e firme usa la skill `laravel-rust` della versione risolta nel progetto.
+Usa questi scenari per scegliere una struttura, non come specifica di funzionalità già presenti nel progetto. Per macro, feature e firme, parti dalla skill documentale `laravel-rust` e verifica che le fonti corrispondano alla versione risolta dal progetto.
 
 ## Un nuovo endpoint CRUD
 
